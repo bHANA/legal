@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReadyWatch — Privacy Policy</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#222;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:780px;margin:0 auto;padding:32px 20px 64px;background:#fff;min-height:100vh}a{color:var(--c,#1e3a5f)}h1{line-height:1.2;margin:.6em 0 .2em;font-size:2rem}h2{margin-top:1.8em;font-size:1.3rem;line-height:1.3}nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.95rem}.draft{margin:20px 0;padding:12px 16px;border:1px solid #e0b85c;background:#fff6dc;color:#533d00;border-radius:8px;font-weight:600}.meta{color:#555;margin-top:0}code{overflow-wrap:anywhere;font-size:.9em}li{margin:.4em 0}.card{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid #e5e5e5}.card strong{font-size:1.1rem}.links{display:flex;gap:18px}footer{margin-top:48px;padding-top:16px;border-top:1px solid #e5e5e5;font-size:.9rem;color:#555}@media(prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}main{background:#191919}a{color:#9cc8ff}.draft{background:#3d3214;border-color:#8b7030;color:#ffe9ad}.card,footer{border-color:#383838}.meta,footer{color:#bbb}}</style>
+</head>
+<body style="--c:#00696E">
+<main>
+<p class="draft" role="note">Draft template: This document should receive legal review before launch.</p>
+<nav><a href="https://bhana.github.io/legal/">Home</a><a href="https://bhana.github.io/legal/readywatch/terms.html">Terms of Service</a></nav>
+<h1>ReadyWatch — Privacy Policy</h1>
+<p class="meta">Effective date: December 30, 2026</p>
+<h2 id="overview">Overview</h2>
+<p>This Privacy Policy explains how Ben Crosby (“we”, “us”) handles information in ReadyWatch. ReadyWatch provides disaster and cyber alerts and preparedness checklists.</p>
+<h2 id="account-information">Account information</h2>
+<p>You can use many features of ReadyWatch as a guest. If you create an account, we use Supabase Auth to store your email address, a unique account identifier, and sign-in information. Supabase manages password authentication; we do not receive your password in readable form.</p>
+<h2 id="household-cyber-and-checklist-information">Household, cyber, and checklist information</h2>
+<p>You can save places such as your home, workplace, or a travel destination. Your household profile may include information about people and pets, ages, medical and mobility needs, medications, transportation, housing, and languages. Your optional cyber profile lists the names of banks, utilities, services, and devices you want to follow. Do not enter passwords, account numbers, or other credentials.</p>
+<p>Saved place details, your household and cyber profiles, kits, family plans, and checklist progress are stored on your device and are not synced, except as described below.</p>
+<h2 id="approximate-location-and-push-alerts">Approximate location and push alerts</h2>
+<p>With your permission, ReadyWatch reads your device location only while the app is in use, for example when you choose to add your current location to a message. You can also save places yourself.</p>
+<p>To send alerts for your saved places, the app registers, or is designed to register, a device record in Supabase containing a push identifier, your account identifier if you are signed in, saved places, identifiers for the services you follow, and your notification settings. Coordinates sent for this purpose are rounded to two decimal places, which is approximately 1 kilometer (about 0.6 miles), and may include county and weather-zone codes. Street addresses, place names, and household or medical details are not included. We also keep a log of which alerts were sent to a device so that the same alert is not repeated.</p>
+<p>Push notifications are delivered through Google Firebase Cloud Messaging and, on Apple devices, Apple Push Notification service. We delete device push records when you delete your account or ask us to delete them.</p>
+<h2 id="end-to-end-encrypted-family-sharing">End-to-end encrypted family sharing</h2>
+<p>Location, checklists, alerts, and safety messages that you share with family or other people through ReadyWatch's in-app sharing are end-to-end encrypted. Content is encrypted on your device before it is sent, and only the sending and receiving devices hold the keys needed to read it. We cannot read this content.</p>
+<p>Our Supabase relay stores the encrypted content together with the sender's and recipient's public keys and the time it was created. This delivery information is not encrypted. The relay removes a message when the receiving device confirms delivery, and stored messages expire 30 days after they are created. If you lose the device or the keys, we cannot recover encrypted messages. A recipient can still keep or share what they receive.</p>
+<p>If you instead share something outside ReadyWatch using your phone's share sheet or text messaging, that content is handled by the app or service you choose and is not protected by ReadyWatch's end-to-end encryption. Medical and medication details are left out of ordinary checklist shares unless you add them.</p>
+<h2 id="ai-processing-and-alert-reports">AI processing and alert reports</h2>
+<p>Household tailoring of checklists normally happens on your device. If you add your own OpenAI or Google Gemini key and consent, the app sends the checklist and relevant household details directly to that provider to reorder or reword the steps.</p>
+<p>We may use OpenAI or Google Gemini on our server to classify public news reports about disasters. This process uses news content, not your household information.</p>
+<p>If you report an incorrect or outdated alert, we store the alert identifier, your optional note, and the time of the report.</p>
+<h2 id="ai-providers">AI providers</h2>
+<p>Information sent to OpenAI or Google Gemini is processed under the terms and privacy policy of that provider and, where you use your own API key, your account settings with that provider. Those providers may retain the information under their policies. We do not ourselves train AI models on your content. Your personal API keys are stored in secure storage on your device.</p>
+<h2 id="purchases-and-subscriptions">Purchases and subscriptions</h2>
+<p>Purchases are processed by the Apple App Store or Google Play. We use RevenueCat to provide Pro access, restore purchases, and manage subscriptions. RevenueCat receives purchase receipts and history, product and subscription status, and an account identifier if you are signed in or an anonymous identifier otherwise. We do not receive your full payment card number.</p>
+<h2 id="analytics">Analytics</h2>
+<p>When analytics are enabled in the app, we send usage events to PostHog, such as actions taken in the app and limited details like counts, plan, provider, screen, or theme. These events are linked to a random identifier created for each installation, which the app does not link to your account. The app limits event properties so that free text and user content are not included. As with any internet request, the receiving service can see your IP address.</p>
+<h2 id="feedback">Feedback</h2>
+<p>If you submit feedback, a bug report, or a feature idea under Settings → Feedback / Report a bug, the app sends your category and description, together with the app version, device platform, and operating system, to a Supabase server function. That function creates an issue in a GitHub repository so we can investigate it. We may use automated tools, including AI coding tools, to help review and resolve these issues.</p>
+<p>You may attach a screenshot. The screenshot is sent to the server function, which records only its file name and approximate size in the GitHub issue. Do not put passwords, API keys, or sensitive personal information in feedback. If you email us, we keep your message to respond to you.</p>
+<h2 id="how-we-share-information">How we share information</h2>
+<p>We use the information described here to provide, secure, and improve the app, process purchases, and respond to you. We do not sell your personal information and do not share it for cross-context behavioral advertising.</p>
+<p>We share information with the service providers named in this policy, which include Supabase, RevenueCat, PostHog, GitHub, OpenAI, Google, Apple, and any other providers specific to this app. We may also disclose information if required by law or to protect the safety and rights of users, the public, or ourselves, or as part of a merger or sale of the app.</p>
+<p>Our providers may process information in the United States and other countries.</p>
+<p>These legal pages are hosted on GitHub Pages. GitHub may log visitor information such as IP addresses.</p>
+<h2 id="retention-and-security">Retention and security</h2>
+<p>We keep account data until you delete your account, unless a longer period is required by law or needed to resolve disputes or prevent abuse. Device data remains on your device until you delete it or uninstall the app. Feedback issues, pseudonymous analytics, and certain provider records may remain after account deletion; you can ask us to delete feedback that identifies you. App stores and RevenueCat may retain transaction records as required for tax, accounting, and legal purposes.</p>
+<p>We use reasonable safeguards, such as secure storage for API keys and access controls on our servers, but no method of storage or transmission is completely secure.</p>
+<h2 id="account-deletion-and-your-choices">Account deletion and your choices</h2>
+<p>You can request deletion in the app under <strong>Settings → Delete account</strong>, or by emailing <a href="mailto:bcrosby4487@gmail.com">bcrosby4487@gmail.com</a> from the email address on your account. We may need to verify your identity before acting on an email request.</p>
+<p>Deleting your account removes your sign-in account and the server data associated with it. For ReadyWatch, this includes the device alert records linked to your account.</p>
+<p>Data stored only on your device is removed separately. Use <strong>Settings → Delete saved data</strong>, or uninstall the app. Guests can use the same option.</p>
+<p>To remove push-alert data if you use ReadyWatch as a guest, contact us. Copies already delivered to family members remain on their devices.</p>
+<p>Deleting your account or uninstalling ReadyWatch does <strong>not</strong> cancel a subscription. Cancel it separately through <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
+<p>Depending on where you live, you may have the right to access, correct, delete, or receive a copy of your personal information, or to object to or restrict certain processing. To make a request, email <a href="mailto:bcrosby4487@gmail.com">bcrosby4487@gmail.com</a>. We will not discriminate against you for exercising these rights. You can change camera, photo, microphone, calendar, location, and notification permissions in your device settings.</p>
+<h2 id="childrens-privacy">Children&#x27;s privacy</h2>
+<p>ReadyWatch is not directed to children under 13, and we do not knowingly collect personal information directly from children under 13. Users under 18 should use the app only with permission from a parent or guardian.</p>
+<p>An adult may enter general information about children in their household, which is stored on that adult's device unless the adult chooses to share it or send it for optional AI processing.</p>
+<p>If you believe a child has provided us with personal information, contact <a href="mailto:bcrosby4487@gmail.com">bcrosby4487@gmail.com</a>. We will investigate and delete the information as appropriate.</p>
+<h2 id="changes-to-this-policy">Changes to this policy</h2>
+<p>We may update this policy. We will post the updated version on this page with a revised effective date and, where required, provide additional notice or request new consent.</p>
+<h2 id="contact">Contact</h2>
+<p>Ben Crosby<br><a href="mailto:bcrosby4487@gmail.com">bcrosby4487@gmail.com</a></p>
+<footer>Contact: <a href="mailto:bcrosby4487@gmail.com">bcrosby4487@gmail.com</a> · <a href="https://bhana.github.io/legal/">All legal documents</a></footer>
+</main>
+</body>
+</html>
